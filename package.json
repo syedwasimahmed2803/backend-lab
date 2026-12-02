@@ -1,0 +1,7 @@
+{
+  "name": "backend-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hands-on exercises: Node internals, testing, cloud, system design, AI engineering",
+  "type": "module"
+}
